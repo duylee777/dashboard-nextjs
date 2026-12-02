@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Page404 from "@/src/pages/components/Page404";
+import Page404 from "@/src/other-pages/components/Page404";
 
 export const metadata: Metadata = {
     title: "404",
